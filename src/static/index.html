@@ -39,6 +39,18 @@
         </form>
         <div id="message" class="hidden"></div>
       </section>
+
+      <section id="todo-container">
+        <h3>Student Todo List</h3>
+        <form id="todo-form">
+          <div class="form-group">
+            <label for="todo-input">New Task:</label>
+            <input type="text" id="todo-input" required maxlength="120" placeholder="Add a task (e.g., Bring cleats for soccer)" />
+          </div>
+          <button type="submit">Add Task</button>
+        </form>
+        <ul id="todo-list" class="todo-list"></ul>
+      </section>
     </main>
 
     <footer>

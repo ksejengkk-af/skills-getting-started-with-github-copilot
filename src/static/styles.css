@@ -63,6 +63,7 @@ section h3 {
   border: 1px solid #ddd;
   border-radius: 5px;
   background-color: #f9f9f9;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
 }
 
 .activity-card h4 {
@@ -72,6 +73,129 @@ section h3 {
 
 .activity-card p {
   margin-bottom: 8px;
+}
+
+.participants-section {
+  margin-top: 12px;
+  padding: 12px;
+  border: 1px solid #d6e4ff;
+  border-radius: 8px;
+  background: linear-gradient(180deg, #f6f9ff 0%, #eef4ff 100%);
+}
+
+.participants-title {
+  margin-bottom: 8px;
+  color: #1a237e;
+  font-size: 0.95rem;
+  letter-spacing: 0.2px;
+}
+
+.participants-list {
+  margin: 0;
+  padding-left: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.participant-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 10px;
+  border: 1px solid #d9e2f2;
+  border-radius: 6px;
+  background-color: #ffffff;
+}
+
+.participant-email {
+  color: #1f2937;
+  font-size: 0.95rem;
+  word-break: break-word;
+}
+
+.participant-remove {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: none;
+  background-color: #fdecec;
+  color: #b42318;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0;
+  transition: background-color 0.2s, transform 0.15s;
+}
+
+.participant-remove:hover {
+  background-color: #f9d4d1;
+  transform: scale(1.06);
+}
+
+.participants-empty {
+  margin: 0;
+  color: #5f6b7a;
+  font-style: italic;
+}
+
+#todo-container {
+  max-width: 500px;
+}
+
+.todo-list {
+  margin-top: 16px;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid #d7deea;
+  border-radius: 8px;
+  background-color: #f7faff;
+}
+
+.todo-text {
+  flex: 1;
+  color: #1f2937;
+}
+
+.todo-item.completed {
+  background-color: #eef7ef;
+  border-color: #c8e6cb;
+}
+
+.todo-item.completed .todo-text {
+  color: #5f6b7a;
+  text-decoration: line-through;
+}
+
+.todo-remove {
+  padding: 6px 10px;
+  font-size: 14px;
+  border-radius: 6px;
+  background-color: #c62828;
+}
+
+.todo-remove:hover {
+  background-color: #b71c1c;
+}
+
+.todo-empty {
+  color: #5f6b7a;
+  font-style: italic;
+  padding: 8px 0;
 }
 
 .form-group {
